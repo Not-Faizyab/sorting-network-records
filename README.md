@@ -63,3 +63,7 @@ mkdir -p out
 ```
 
 Runs depend on timing as well as the seed, so they are not exactly repeatable and may need several tries.
+
+## Licence
+
+[MIT](LICENSE), except `start/n34_size209_depth16_dobbelaere.txt`, which is Bert Dobbelaere's network and is not covered by it.
