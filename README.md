@@ -1,14 +1,15 @@
-# Two new sorting network records
+# A new sorting network record for 34 inputs
 
-Found on 23 December 2026 (UTC).
+Two networks found on 23 December 2026 (UTC). The 34-input one is a new record. The 19-input one matches a result that
+Doğaç Eldenk had found shortly before.
 
-| Inputs | Depth (layers) | Comparators | Best listed before at that depth | File |
-|---|---|---|---|---|
-| 34 | 15 | **211** | 213 | [n34_size211_depth15.txt](networks/n34_size211_depth15.txt) |
-| 19 | 11 | **86** | 87 | [n19_size86_depth11.txt](networks/n19_size86_depth11.txt) |
+| Inputs | Depth (layers) | Comparators | Listed at that depth on 19 December | Status | File |
+|---|---|---|---|---|---|
+| 34 | 15 | **211** | 213 | New. The list's maintainer has accepted it for the next version | [n34_size211_depth15.txt](networks/n34_size211_depth15.txt) |
+| 19 | 11 | 86 | 87 | Found independently, but not first: Doğaç Eldenk had already reached the same size and depth | [n19_size86_depth11.txt](networks/n19_size86_depth11.txt) |
 
-"Listed before" means Bert Dobbelaere's [list of sorting networks](https://bertdobbelaere.github.io/sorting_networks.html)
-and its [extended version](https://bertdobbelaere.github.io/sorting_networks_extended.html), last updated 19 December 2026.
+"Listed" refers to Bert Dobbelaere's [list of sorting networks](https://bertdobbelaere.github.io/sorting_networks.html)
+and its [extended version](https://bertdobbelaere.github.io/sorting_networks_extended.html), as updated on 19 December 2026.
 
 These are the smallest networks known to us **at the given depth**. The smallest known sizes at any depth are unchanged:
 209 comparators for 34 inputs (depth 16) and 85 for 19 inputs (depth 12). Optimality is not claimed.
