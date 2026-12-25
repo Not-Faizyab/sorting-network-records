@@ -5,7 +5,7 @@ Doğaç Eldenk had found shortly before.
 
 | Inputs | Depth (layers) | Comparators | Listed at that depth on 19 December | Status | File |
 |---|---|---|---|---|---|
-| 34 | 15 | **211** | 213 | New. The list's maintainer has accepted it for the next version | [n34_size211_depth15.txt](networks/n34_size211_depth15.txt) |
+| 34 | 15 | **211** | 213 | New. [In the list](https://bertdobbelaere.github.io/sorting_networks_extended.html#N34L211D15) since 24 December 2026 | [n34_size211_depth15.txt](networks/n34_size211_depth15.txt) |
 | 19 | 11 | 86 | 87 | Found independently, but not first: Doğaç Eldenk had already reached the same size and depth | [n19_size86_depth11.txt](networks/n19_size86_depth11.txt) |
 
 "Listed" refers to Bert Dobbelaere's [list of sorting networks](https://bertdobbelaere.github.io/sorting_networks.html)
